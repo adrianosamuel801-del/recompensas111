@@ -1,12 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
+<meta charset="UTF-8">
 <title>Reclamar recompensas</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+width:300px;
+}
+
+h1{
+margin-bottom:10px;
+}
+
+p{
+color:#555;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#4facfe;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2e8df5;
+}
+
+</style>
+
 </head>
 
 <body>
-<h1>iniciar sesión</h1>
-<p>Encontraremos tu cuenta de gmail.</p>
-</body>
 
+<div class="container">
+
+<h1>Reclamar recompensas</h1>
+
+<p>Inicia sesión para encontrar tu cuenta</p>
+
+<form>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<input type="password" placeholder="Contraseña" required>
+
+<button type="submit">Iniciar sesión</button>
+
+</form>
+
+</div>
+
+</body>
 </html>
+
